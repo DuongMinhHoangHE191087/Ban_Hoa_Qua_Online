@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="MetaFruit: fruit basket">
+<title>MetaFruit: fruit basket</title>
+<defs>
+<linearGradient id="g-ban-hoa-qua-online" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0" stop-color="#288a4d"/>
+<stop offset="1" stop-color="#10612e"/>
+</linearGradient>
+</defs>
+<rect x="1" y="1" width="126" height="126" rx="30" fill="url(#g-ban-hoa-qua-online)"/>
+<rect x="1.5" y="1.5" width="125" height="125" rx="29.5" fill="none" stroke="#fff" stroke-opacity="0.18"/>
+<g transform="translate(32 32)" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 32 H56 L50 57 H14 Z"/><path d="M22 32 L25 57"/><path d="M42 32 L39 57"/><path d="M10 44 H54"/><circle cx="32" cy="21" r="11" fill="#fff" stroke="none"/><path d="M32 10 C34 5 40 5 43 7 C41 12 36 13 32 10 Z" fill="#fff" stroke="none"/></g>
+</svg>
